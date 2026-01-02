@@ -1,0 +1,43 @@
+# ==========================================================
+# Production Line Sensor Monitoring Dashboard
+# ==========================================================
+# Operating System: Windows 10 / Windows 11
+# Python Version  : Python 3.9 or higher (64-bit REQUIRED)
+#
+# ----------------------------------------------------------
+# REQUIRED EXTERNAL TOOLS (must be installed manually)
+# ----------------------------------------------------------
+# 1) Virtual Serial Port Emulator (for COM sensors)
+#    virtual serial port driver pro 
+#    Create paired ports such as COM3 <-> COM4
+#   Create paired ports such as COM1 <-> COM2
+ To run both sensors on the 2 serial ports 
+# 2) TCP Communication
+#    - Uses built-in Windows networking (no extra install)
+
+# ----------------------------------------------------------
+# PYTHON PACKAGE DEPENDENCIES
+# ----------------------------------------------------------
+matplotlib>=3.7
+numpy>=1.23
+pyserial>=3.5
+plyer>=2.0.0  
+# ----------------------------------------------------------
+# BUILT-IN PYTHON LIBRARIES (no installation required)
+# ----------------------------------------------------------
+# tkinter
+# threading
+# queue
+# datetime
+# collections
+# logging
+# socket
+#
+# ----------------------------------------------------------
+# INSTALLATION INSTRUCTIONS
+# ----------------------------------------------------------
+# 1) Install Python from:
+#    https://www.python.org/downloads/
+#
+# 4) Run the application:
+#    python run_all.py
